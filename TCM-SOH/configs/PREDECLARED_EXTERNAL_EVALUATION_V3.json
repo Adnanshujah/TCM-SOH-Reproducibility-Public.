@@ -1,0 +1,20 @@
+{
+  "frozen_before_external_evaluation": true,
+  "primary": "HR100",
+  "controls": {
+    "G00": {
+      "purpose": "Global-trainable-weight-only control",
+      "overrides": {
+        "weighting": "global",
+        "beta": 0.0,
+        "beta_trainable": false,
+        "route_weight": 0.5
+      }
+    }
+  },
+  "scenarios": ["slow", "fast", "combined"],
+  "input_routes": ["both", "td", "fd"],
+  "seeds": [11, 22, 33, 44, 55],
+  "primary_metric": "CellMacro_RMSE",
+  "notes": "One checkpoint is evaluated under every input route. This file was created after DOD100 selection and before V3 opened the previously observed DOD50 legacy benchmark."
+}
